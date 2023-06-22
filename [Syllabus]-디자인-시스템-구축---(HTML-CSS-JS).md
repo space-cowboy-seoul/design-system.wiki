@@ -1,8 +1,15 @@
-# ATOMS
+# Atomic Design
+## ATOMS
 
-# MOLECULES
+## MOLECULES
 
-# ORGANISMS
+## ORGANISMS
 
-# TEMPLATES
+## TEMPLATES
 
+# 
+
+
+# Reference
+https://atlassian.design/
+https://designsystem.axa.com/
