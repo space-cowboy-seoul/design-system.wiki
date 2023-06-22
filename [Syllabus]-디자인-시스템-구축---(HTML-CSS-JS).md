@@ -12,6 +12,7 @@
 # Foundations
 ## Accessibility
 ## Color
+## Grid System
 ## Spacing
 ## Typography
 
