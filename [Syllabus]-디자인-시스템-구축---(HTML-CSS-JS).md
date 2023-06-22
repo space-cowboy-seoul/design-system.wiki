@@ -9,6 +9,14 @@
 
 
 ***
+# Foundations
+## Accessibility
+## Color
+## Spacing
+## Typography
+
+
+***
 
 
 # Reference
