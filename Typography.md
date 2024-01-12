@@ -9,7 +9,8 @@ Typeface는 "글꼴"을 의미합니다. 보통 typeface와 font를 구분없이
 사용자가 쉽게 정보의 구성과 구조를 파악하고 가독성 있는 내용을 표시하기 위해서 텍스트가 작성된 영역과 요소에 따라 적합한 스타일을 제공하는 것이 중요합니다. Type styles를 구성하는 요소로는 Font size, Line height, Font weight가 대표적이며, 정의된 styles마다 HTML tag(예: h1, h2, h3, link 등)를 지정해서 적용하면 일관된 type styles를 유지 보수하기 편리합니다. 
 
 
-## 
+## General guidelines
+- ddd
 
 
 
